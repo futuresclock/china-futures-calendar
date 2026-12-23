@@ -1,15 +1,15 @@
 # China futures exchange holidays (SHFE, INE, DCE, CZCE, GFEX, CFFEX)
 
-**Next closure: New Year’s Day — closed 2027-01-01 to 2027-01-03, reopens 2027-01-04** (SHFE, INE, DCE, CZCE, GFEX, CFFEX).
+**Next closure: New Year’s Day — closed 2027-01-01 to 2027-01-03, reopens 2027-01-04; night sessions resume 2027-01-04** (SHFE, INE, DCE, CZCE, GFEX, CFFEX).
 
 Every closure, reopening day and first night session back for China's six futures exchanges, as CSV and JSON, updated automatically from each exchange's own notice.
 
 | Holiday | Closed | Reopens | Night session back | Exchanges |
 |---|---|---|---|---|
-| New Year’s Day | 2027-01-01 → 2027-01-03 | 2027-01-04 | — | SHFE, INE, DCE, CZCE, GFEX, CFFEX |
-| Spring Festival | 2027-02-05 → 2027-02-14 | 2027-02-15 | — | SHFE, INE, DCE, CZCE, GFEX, CFFEX |
-| Qingming Festival | 2027-04-03 → 2027-04-05 | 2027-04-06 | — | SHFE, INE, DCE, CZCE, GFEX, CFFEX |
-| Labour Day | 2027-05-01 → 2027-05-05 | 2027-05-06 | — | SHFE, INE, DCE, CZCE, GFEX, CFFEX |
+| New Year’s Day | 2027-01-01 → 2027-01-03 | 2027-01-04 | 2027-01-04 | SHFE, INE, DCE, CZCE, GFEX, CFFEX |
+| Spring Festival | 2027-02-05 → 2027-02-14 | 2027-02-15 | 2027-02-15 | SHFE, INE, DCE, CZCE, GFEX, CFFEX |
+| Qingming Festival | 2027-04-03 → 2027-04-05 | 2027-04-06 | 2027-04-06 | SHFE, INE, DCE, CZCE, GFEX, CFFEX |
+| Labour Day | 2027-05-01 → 2027-05-05 | 2027-05-06 | 2027-05-06 | SHFE, INE, DCE, CZCE, GFEX, CFFEX |
 
 ## Files
 
