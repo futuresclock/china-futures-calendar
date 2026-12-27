@@ -11,6 +11,8 @@ Every closure, reopening day and first night session back for China's six future
 | Qingming Festival | 2027-04-03 → 2027-04-05 | 2027-04-06 | 2027-04-06 | SHFE, INE, DCE, CZCE, GFEX, CFFEX |
 | Labour Day | 2027-05-01 → 2027-05-05 | 2027-05-06 | 2027-05-06 | SHFE, INE, DCE, CZCE, GFEX, CFFEX |
 
+Chinese New Year 2027 by market, including Hong Kong, Stock Connect and the last night session before the holiday: https://marketsopen.today/holidays/2027/chinese-new-year
+
 ## Files
 
 - `data/holidays-2026.csv` · `data/holidays-2026.json` — 42 rows, data_version `2026.10.22-rc.1`
