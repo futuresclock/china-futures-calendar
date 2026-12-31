@@ -28,7 +28,7 @@ Columns: `closed_from`/`closed_to` include adjoining weekends; `night_session_re
 
 ## Live calendar and alerts
 
-- Year view with sources: https://marketsopen.today/holidays/2026
+- Year view with sources: https://marketsopen.today/holidays/2027
 - Every market, every date, API: https://marketsopen.today/data
 - Change alerts, webhook and a self-updating calendar subscription: Markets Open Pro
 
